@@ -19,13 +19,12 @@
 <link rel="preload" href="fonts/bodoni-moda-25f68c.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/bodoni-moda-b34bf4.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/jost-35841f.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="img/hero-m.webp" media="(max-width: 899px)" fetchpriority="high">
-<link rel="preload" as="image" href="img/hero-1100.webp" media="(min-width: 900px)" fetchpriority="high">
+<link rel="preload" as="image" href="img/cup-cut.webp" fetchpriority="high">
 <style>html.fl body{opacity:0}body{transition:opacity .25s ease}</style>
 <script>(function(){var d=document.documentElement,seen=0;window.__t0=performance.now();try{seen=localStorage.getItem("doppio-intro")}catch(e){}var fam=["400 1em \"Bodoni Moda\"","italic 400 1em \"Bodoni Moda\"","400 1em Jost"];function fonts(){return Promise.all(fam.map(function(f){return document.fonts.load(f,"A\u00e8")}))}var ready=new Promise(function(r){document.addEventListener("DOMContentLoaded",function(){fonts().then(r,r)})});if(!seen){d.classList.add("veil");try{localStorage.setItem("doppio-intro","1")}catch(e){}window.__fonts=ready;return}d.classList.add("fl");var HERO=true,gone=0;function rel(){if(gone)return;gone=1;d.classList.remove("fl")}function hero(){return new Promise(function(r){if(!HERO)return r();var n=0;(function p(){var i=document.querySelector("[data-first]");if(i&&i.complete&&i.naturalWidth){i.decode?i.decode().then(r,r):r()}else if(++n>60)r();else setTimeout(p,40)})()})}ready.then(hero).then(rel,rel);setTimeout(rel,HERO?2400:1200)})();</script>
-<link rel="stylesheet" href="fonts.css?v=1">
-<link rel="stylesheet" href="styles.css?v=1">
-<script src="app.js?v=1" defer></script>
+<link rel="stylesheet" href="fonts.css?v=2">
+<link rel="stylesheet" href="styles.css?v=2">
+<script src="app.js?v=2" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Doppio Coffee House","url":"https://ahmedfakhr1.github.io/doppio-preview/","image":"https://ahmedfakhr1.github.io/doppio-preview/img/og.jpg","description":"An Italian coffee bar at East Plaza by STM, New Cairo. Italian soul in every cup.","servesCuisine":["Coffee","Italian","Bakery"],"hasMenu":"https://ahmedfakhr1.github.io/doppio-preview/menu.html","address":{"@type":"PostalAddress","streetAddress":"East Plaza by STM","addressLocality":"New Cairo","addressCountry":"EG"},"sameAs":["https://www.instagram.com/doppio.egypt/","https://www.facebook.com/people/Doppio-Coffee-House/61594138390553/"]}</script>
 </head>
 <body class="home">
@@ -54,19 +53,19 @@
 <div id="top-sentinel" aria-hidden="true" style="position:absolute;top:28px;left:0;width:1px;height:1px"></div>
 <main id="main">
 <section class="hero" aria-label="Doppio Coffee House">
-  <div class="hero-media"><picture><source media="(max-width: 899px)" srcset="img/hero-m.webp"><img src="img/hero-1100.webp" width="1100" height="1380" alt="A terracotta wall with a sculpted Vespa above a sage sofa, the mint bar at the left" fetchpriority="high" decoding="async" data-first></picture></div>
-  <h1 class="hero-line"><span class="sr">Doppio Coffee House. </span>Italian soul in every cup.</h1>
+  <img class="hero-logo" src="img/logo-wordmark-cream.png" alt="" width="640" height="105">
+  <h1 class="hero-line"><span class="sr">Doppio Coffee House. </span><span class="nb">Italian soul</span> <span class="nb">in every cup.</span></h1>
+  <div class="hero-cup"><img data-first src="img/cup-cut.webp" width="310" height="468" alt="A Doppio takeaway cup filled with tiramisu cream and a ladyfinger" fetchpriority="high"></div>
   <div class="hero-cta"><a class="btn btn-dark" href="menu.html">See the menu</a></div>
 </section>
 
-<section class="b-story" aria-labelledby="story-h">
-  <div class="wrap story-grid">
+<section class="pst pst--ciao" aria-labelledby="story-h">
+  <p class="pst__type" aria-hidden="true">Ciao.</p>
+  <div class="pst__obj"><img src="img/plate-cut.webp" width="572" height="572" loading="lazy" decoding="async" alt="A Doppio plate with tiramisu, dusted with cocoa"></div>
+  <div class="pst__cap">
     <h2 class="story-title" id="story-h"><span class="nb">Italy called.</span> <span class="nb">New Cairo answered.</span></h2>
-    <figure class="story-photo"><img src="img/cup.webp" width="720" height="1280" loading="lazy" alt="A V60 pour into a brown Doppio takeaway cup, in front of an apron embroidered with a gold D"></figure>
-    <div class="story-text">
-      <p class="lead">Meet Filippo Vescovi, our Italian coffee expert, from selecting the beans to perfecting every pour.</p>
-      <p class="wink">A little espresso, a lot of &ldquo;ciao&rdquo;.</p>
-    </div>
+    <p class="lead">Meet Filippo Vescovi, our Italian coffee expert, from selecting the beans to perfecting every pour.</p>
+    <p class="wink">A little espresso, a lot of &ldquo;ciao&rdquo;.</p>
   </div>
 </section>
 
@@ -100,19 +99,15 @@
   </div>
 </section>
 
-<section class="room" aria-labelledby="room-h">
-  <h2 class="room-line" id="room-h">Good coffee deserves a good setting.</h2>
-  <div class="room-media"><img src="img/room-1106.webp" srcset="img/room-760.webp 760w, img/room-1106.webp 1106w" sizes="100vw" width="1106" height="1387" loading="lazy" alt="The Doppio room: terracotta walls and ceiling, a mint bar under green pendants, oak tables and cream chairs"></div>
+<section class="pst pst--room" aria-labelledby="room-h">
+  <h2 class="pst__type pst__type--read" id="room-h"><span class="nb">Good coffee</span> <span class="nb">deserves a</span> <span class="nb">good setting.</span></h2>
+  <div class="room-media"><picture><source media="(max-width: 899px)" srcset="img/vespa-m.webp"><img src="img/vespa-1100.webp" width="1100" height="1380" loading="lazy" decoding="async" alt="A terracotta wall with a sculpted Vespa above a sage sofa, the mint bar at the left"></picture></div>
 </section>
 
-<section class="bake" aria-labelledby="bake-h">
-  <div class="wrap">
-    <div class="bake-pair">
-      <figure class="p1"><img src="img/bake-fold.webp" width="900" height="1125" loading="lazy" alt="A baker lifts a laminated dough sheet, a gold D embroidered on the apron"></figure>
-      <figure class="p2"><img src="img/bake-shape.webp" width="900" height="1125" loading="lazy" alt="Gloved hands rolling croissants on a steel bench"></figure>
-    </div>
-    <h2 class="bake-cap" id="bake-h"><span class="nb">From the first fold to the final bake,</span> <span class="nb">every layer is worth the wait.</span></h2>
-  </div>
+<section class="pst pst--forno" aria-labelledby="bake-h">
+  <p class="pst__type" aria-hidden="true">Dal forno</p>
+  <div class="pst__obj"><img src="img/croissants-cut.webp" width="1100" height="622" loading="lazy" decoding="async" alt="Three shaped croissants ready for the oven"></div>
+  <h2 class="bake-cap" id="bake-h"><span class="nb">From the first fold to the final bake,</span> <span class="nb">every layer is worth the wait.</span></h2>
 </section>
 
 <section class="b-visit" aria-labelledby="visit-h">
@@ -135,6 +130,7 @@
 </footer>
 <dialog id="ar-dialog" aria-label="Arabic"><p>Arabic is not in this preview, it will be live in the final version.</p><button class="btn btn-dark" type="button">Close</button></dialog>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="motion.js?v=1" defer></script>
+<script src="motion.js?v=2" defer></script>
+<script src="poster.js?v=2" defer></script>
 </body>
 </html>
